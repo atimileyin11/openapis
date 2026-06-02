@@ -6,14 +6,11 @@
 Thumbs.db
 
 # Editor
-.vscode/
 .idea/
 *.swp
 *.swo
 
 # Env
-.env
-.env.local
 *.key
 
 # Python (in case)
@@ -24,3 +21,8 @@ venv/
 
 # Node (in case)
 node_modules/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
